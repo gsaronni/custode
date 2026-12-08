@@ -39,8 +39,8 @@
     a different commit, or if CHANGELOG.md has no section for the version.
 
 .EXAMPLE
-    .\bin\publish-showcase.ps1 -ShowcaseRoot ..\docs-versioning -DryRun
-    .\bin\publish-showcase.ps1 -ShowcaseRoot ..\docs-versioning -Push -Release
+    .\bin\publish-showcase.ps1 -ShowcaseRoot ..\custode -DryRun
+    .\bin\publish-showcase.ps1 -ShowcaseRoot ..\custode -Push -Release
 #>
 [CmdletBinding()]
 param(
@@ -192,7 +192,7 @@ Write-Host "    rules   : $($Rules.Exclude.Count) exclude, $($ReplaceRules.Count
 
 # --- 1. Export HEAD ------------------------------------------------------------------------------
 
-$Export = Join-Path ([System.IO.Path]::GetTempPath()) "docs-versioning-showcase-$([guid]::NewGuid().ToString('N'))"
+$Export = Join-Path ([System.IO.Path]::GetTempPath()) "custode-showcase-$([guid]::NewGuid().ToString('N'))"
 $Zip    = "$Export.zip"
 $Notes  = "$Export.notes.md"
 New-Item -ItemType Directory -Path $Export | Out-Null

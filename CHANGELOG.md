@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to the docs-versioning project are documented here. Format loosely follows [Keep a Changelog](https://keepachangelog.com).
+All notable changes to the custode project are documented here. Format loosely follows [Keep a Changelog](https://keepachangelog.com).
+
+## Unreleased
+
+### Changed
+- Public repository renamed to custode.
 
 ## 1.1.2 (dev) 2026-10-29
 

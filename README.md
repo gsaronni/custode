@@ -1,12 +1,14 @@
-# docs-versioning
+# custode
 
-[![Release](https://img.shields.io/github/v/release/gsaronni/docs-versioning)](https://github.com/gsaronni/docs-versioning/releases)
+[![Release](https://img.shields.io/github/v/release/gsaronni/custode)](https://github.com/gsaronni/custode/releases)
 [![PowerShell](https://img.shields.io/badge/PowerShell-7%2B-5391FE?logo=powershell&logoColor=white)](https://github.com/PowerShell/PowerShell)
 [![restic](https://img.shields.io/badge/backend-restic-3E8AFB)](https://restic.net/)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A restic-based backup and restore tool for a non-technical Windows user (originally built for my dad), with a plain point-and-click GUI on top of the same logic the command-line scripts use. It has been in daily use on the target machine since August 2026. See `CHANGELOG.md` for the full history and `ROADMAP.md` for what comes next.
+
+Formerly docs-versioning.
 
 ## What it does
 
@@ -26,7 +28,7 @@ A restic-based backup and restore tool for a non-technical Windows user (origina
 ## Folder structure
 
 ```
-docs-versioning/
+custode/
   VERSION                         single source of truth for the version shown in the GUI
   CHANGELOG.md
   ROADMAP.md
